@@ -1,0 +1,35 @@
+---
+import { Image } from "astro:assets";
+
+import imageInterieur from "../assets/img/hero.avif";
+---
+
+<div
+  class="grille relative grid h-screen items-end py-40 text-white before:absolute before:inset-0 before:-z-5 before:bg-gradient-to-t before:from-black/60 before:to-black/40"
+>
+  <p class="text-2xl font-semibold lg:col-span-6 lg:col-start-4">
+    We Craft Interiors<br />
+    <span class="text-primary-light">Since 2014</span>
+  </p>
+  <ul class="lg:col-span-3 lg:col-start-10">
+    <li>Tech Specifications</li>
+    <li>Design Project</li>
+    <li>3D visualisation</li>
+  </ul>
+  <h1
+    class="text-[clamp(3.75rem,1.9057rem+6.1475vw,7.5rem)] leading-[0.9] lg:col-span-12 lg:grid lg:grid-cols-subgrid lg:gap-8 lg:leading-[0.6]"
+  >
+    <span class="lg:col-span-12">Your House is</span>
+    <span class="lg:col-span-12 lg:justify-self-end">
+      the Place <span class="text-primary-light">of Mood</span>
+    </span>
+  </h1>
+  <Image
+    class="absolute inset-0 -z-10 size-full object-cover"
+    src={imageInterieur}
+    alt="Interior"
+    width={800}
+    height={600}
+    layout="constrained"
+  />
+</div>
